@@ -1,0 +1,1 @@
+{"name":"Local: lettersdown","url":"f:\\Codes\\CP\\Competitive-Programming\\Day44\\lettersdown.cpp","tests":[{"id":1794496813007,"input":"5\n4\nabca\n4\nabdc\n7\nracecar\n4\ncbad\n4\nzaza\n","output":"1\n3\n0\n2\n25\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Codes\\CP\\Competitive-Programming\\Day44\\lettersdown.cpp","group":"local","local":true}
