@@ -1,0 +1,1 @@
+{"name":"Local: mexandxor","url":"f:\\Codes\\CP\\Competitive-Programming\\Day49\\mexandxor.cpp","tests":[{"id":1797688444398,"input":"4\n1\n2\n3\n4\n","output":"1\n2\n0\n1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Codes\\CP\\Competitive-Programming\\Day49\\mexandxor.cpp","group":"local","local":true}

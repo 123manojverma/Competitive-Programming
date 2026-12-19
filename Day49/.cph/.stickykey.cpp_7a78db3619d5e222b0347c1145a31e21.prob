@@ -1,0 +1,1 @@
+{"name":"Local: stickykey","url":"f:\\Codes\\CP\\Competitive-Programming\\Day49\\stickykey.cpp","tests":[{"id":1797268556361,"input":"3\n3\nabbc\n3\naaaa\n4\naabbb\n","output":"1\n1\n2\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Codes\\CP\\Competitive-Programming\\Day49\\stickykey.cpp","group":"local","local":true}
