@@ -1,0 +1,1 @@
+{"name":"Local: minmaxgame","url":"f:\\Codes\\CP\\Competitive-Programming\\Day50\\minmaxgame.cpp","tests":[{"id":1797856692732,"input":"3\n5\n1 0 1 0 1\n3\n0 0 1\n4\n1 1 0 0\n","output":"Bessie\nElsie\nBessie\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Codes\\CP\\Competitive-Programming\\Day50\\minmaxgame.cpp","group":"local","local":true}
